@@ -1,1 +1,1 @@
-For the Wiki go to: [this page](github.com/NotMask/SimpleM3DS/wiki)
+For the Wiki go to: [this page](https://github.com/NotMask/SimpleM3DS/wiki)
